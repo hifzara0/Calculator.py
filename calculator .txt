@@ -1,0 +1,5 @@
+Enter num: 1500
+Enter num: 1500
+Total value: 3000
+
+[Program finished]
